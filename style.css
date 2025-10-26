@@ -1,0 +1,120 @@
+/* Header logos */
+.header-logo {
+  max-height: 60px;
+}
+
+/* Make header title responsive */
+.header-title {
+  font-size: 1.5rem; /* Base size for small screens */
+  color: #2E7239;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Medium screens (≥768px) */
+@media (min-width: 768px) {
+  .header-title {
+    font-size: 1.05rem;
+  }
+}
+
+/* Large screens (≥992px) */
+@media (min-width: 992px) {
+  .header-title {
+    font-size: 2.25rem;
+  }
+}
+
+/* Extra small screens (<576px) — optional for very small devices */
+@media (max-width: 575.98px) {
+  .header-title {
+    font-size: 1.05rem;
+  }
+}
+
+.header-address {
+  color: #2E7239;
+  font-weight: 300;
+  font-size: 0.95rem; /* Base font size for small screens (~15px) */
+  line-height: 1.4;
+  margin: 0;
+  text-align: center; /* Optional: center align on mobile */
+}
+
+/* Medium screens (≥768px) */
+@media (min-width: 768px) {
+  .header-address {
+    font-size: 1rem; /* ~16px */
+    text-align: left;
+  }
+}
+
+/* Large screens (≥992px) */
+@media (min-width: 992px) {
+  .header-address {
+    font-size: 1.1rem; /* ~17.5px */
+  }
+}
+
+
+/* Carousel images */
+#heroCarousel img {
+  object-fit: cover;
+  max-height: 360px;
+}
+
+/* News scroller (vertical) */
+.news-scroller {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  height: 180px;
+  overflow: hidden;
+  position: relative;
+}
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  width: 100%;
+  animation: scrollNews 12s linear infinite;
+}
+.news-list li {
+  padding: 8px;
+  border-bottom: 1px dashed #eee;
+  background: transparent;
+  color: #222;
+}
+@keyframes scrollNews {
+  0% { top: 100%; }
+  100% { top: -100%; }
+}
+.news-scroller:hover .news-list {
+  animation-play-state: paused;
+}
+
+/* Image scroller (left-right) */
+.image-scroller { overflow: hidden; white-space: nowrap; }
+.image-track { display: inline-block; animation: scrollLeft 20s linear infinite; }
+.image-track img { height: 80px; width: auto; border-radius: 6px; }
+@keyframes scrollLeft {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+.image-scroller:hover .image-track { animation-play-state: paused; }
+
+/* Dropdown menu custom color (if you want same purple) */
+.dropdown-menu {
+  background-color: #361D92;
+}
+.dropdown-menu .dropdown-item {
+  color: #fff;
+}
+.dropdown-menu .dropdown-item:hover {
+  background-color: rgba(255,255,255,0.06);
+}
+
+/* Footer styling */
+footer { background: #1a1a1a; color: #fff; }

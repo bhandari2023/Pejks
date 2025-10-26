@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PEJKS - Responsive Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Your custom CSS file (also below I provide CSS to add) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="py-3 bg-light border-bottom">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="#home" class="nav-link">
+                <img src="images/Logo3.png" alt="Left Logo" class="header-logo d-none d-md-block"
+                    style="max-height:100%; width:auto;">
+            </a>
+
+            <div class="text-center">
+                <h1 class="header-title">
+                    PEJKS Management Services <br> Pvt. Ltd.
+                </h1>
+                <p class="header-address m-0">
+                    (Haldwani Road, Bandiya, Kichha, Udham Singh Nagar, Uttarakhand 263148)
+                </p>
+            </div>
+            <div class="contact-info d-none d-md-block" style="color:#2E7239;">
+                <div class="contact-heading">शिकायत/पूछताछ हेतु संपर्क करें</div>
+                <div class="contact-locations">
+                    <span>देहरादून</span>
+                    <span style="margin-left:110px;">किच्छा</span>
+                </div>
+                <div class="contact-phones">
+                    📞: 7500134436 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 📞: 05944315683
+                </div>
+                <div class="contact-email">
+                    📧: info@pejksms.co.in
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar (use navbar-dark for dark background) -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #361D92;">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-start" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" href="#home">मुख्य पृष्ठ</a>
+                    </li>
+
+                    <!-- Dropdown: हमारे सन्दर्भ में -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="aboutDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            हमारे सन्दर्भ में
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="aboutDropdown">
+                            <li><a class="dropdown-item" href="#mission">प्रस्तावना, गठन, उद्देश्य और सेवांए</a></li>
+                            <li><a class="dropdown-item" href="#vision">निदेशक मंडल</a></li>
+                            <li><a class="dropdown-item" href="#sangathan">संगठनात्मक ढॉंचा</a></li>
+                            <li><a class="dropdown-item" href="#karyapranali">कार्य प्रणाली</a></li>
+                            <li><a class="dropdown-item" href="#samarthya">सामथ्‍र्य और उपलब्धियॉ</a></li>
+                            <li><a class="dropdown-item" href="#grahak">ग्राहक</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Dropdown: नौकरियाँ -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="jobsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            नौकरियाँ
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="jobsDropdown">
+                            <li><a class="dropdown-item" href="#job1">नई नौकरियाँ</a></li>
+                            <li><a class="dropdown-item" href="#job2">रिक्तियाँ</a></li>
+                            <li><a class="dropdown-item" href="#job3">नौकरी पोस्ट करें</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link text-white" href="#dashboard">जॉब-डैशबोर्ड</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#post-job">नौकरी पोस्ट करें</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HOME (contains hero + services) ===== -->
+    <section id="home" class="content-section">
+        <div class="container my-2">
+            <div class="row align-items-center g-4">
+                <!-- Carousel (left 7 cols) -->
+                <div class="col-md-7">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/media/staff (1).jpeg" class="d-block w-100 rounded" alt="Slide 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/media/staff (1).jpg" class="d-block w-100 rounded" alt="Slide 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/media/staff (2).jpg" class="d-block w-100 rounded" alt="Slide 3">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right (3 thumbnails + 3 buttons) -->
+                <div class="col-md-5 text-center">
+                    <div class="mb-3 d-flex justify-content-center gap-2 flex-wrap">
+                        <img src="images/media/dhami.jpg" class="img-thumbnail" alt="Thumb 1"
+                            style="width: 150px; height: 150px;">
+                        <img src="images/media/rekha.jpg" class="img-thumbnail" alt="Thumb 2"
+                            style="width: 150px; height: 150px;">
+                        <img src="images/media/Dhan-Singh-Rawat-44.jpg" class="img-thumbnail" alt="Thumb 3"
+                            style="width: 150px; height: 150px;">
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-lg text-white" style="background-color: #361D92;">नई नौकरियों के लिए
+                            नामांकन</button>
+                        <button class="btn btn-lg text-white" style="background-color: #361D92;">नौकरियों की
+                            रिक्तियाँ</button>
+                        <button class="btn btn-lg text-white" style="background-color: #361D92;">नौकरी पोस्ट
+                            करें</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services (kept inside home) -->
+            <section id="services" class="bg-light py-5">
+                <div class="container">
+                    <div class="row"> <!-- Left Side (7 columns, Hindi text) -->
+                        <div class="col-md-7">
+                            <h3 class="text-success fw-bold">हमारा विजन ⮷</h3>
+                            <p>“उत्कृष्ट, पारदर्शी, कुशल तथा उच्च नैतिक मानकों के साथ एक प्र​तिष्ठित आउटसोर्सिंग एजेन्सी
+                                बनाना।” </p>
+                            <h3 class="text-success fw-bold">हमारा मिशन ⮷</h3>
+                            <p>“प्रशिक्षण, पुर्नवास एवं पुन: रोजगार के माध्यम से पूर्व सैनिकों एवं उनके आश्रितों को
+                                सम्मानित और स्वावलम्बी बनाना।”</p>
+                            <h3 class="text-success fw-bold">महत्वपूर्ण आदेश / दस्तावेज ⮷</h3>
+                            <ul class="list-unstyled">
+                                <li>📌 उपनल के माध्यम से प्रायोजित कार्मिकों के नियत मानदेय का पुनरीक्षण शासनादेश
+                                    संख्या- 311/XVII-C-1/2024-09(17)2004-TC-2 दिनांक 26 फरवरी, 2024.</li>
+                                <li>📌 उपनल के माध्यम से प्रायोजित कार्मिको को प्रोत्साहन भत्ते की धनराशि को प्रतिमाह
+                                    भुगतान किये जाने के सम्बन्ध में शासनादेश - दिनांक 10 मई , 2023</li>
+                                <li>📌 मानदेय का पुनरीक्षण शासनादेश संख्या-735/XVII-5/2020-09(17)/2004-TC-1 दिनांक 21
+                                    अगस्त, 2020</li>
+                                <li>📌 नये कार्मिक हेतु व्यक्तिगत विवरण फार्म</li>
+                                <li>📌 नये कार्मिक हेतु व्यक्तिगत समझौता (Agreement) फार्म</li>
+                                <li>📌 नये कार्मिक हेतु ई .पी .एफ फार्म</li>
+                            </ul>
+                        </div> <!-- Right Side (5 columns) -->
+                        <div class="col-md-5">
+                            <h4 class="text-center text-white fw-bold" style="background-color: #361D92;">समाचार /
+                                News</h4>
+                            <div class="news-scroller mt-4">
+
+                                <div class="news-container">
+                                    <ul class="news-list">
+                                        <li>📢 नई नौकरियों की अधिसूचना शीघ्र जारी होगी।</li>
+                                        <li>📢 प्रशिक्षण कार्यक्रम का आयोजन अगले माह।</li>
+                                        <li>📢 मानदेय पुनरीक्षण हेतु आवेदन खुले हैं।</li>
+                                        <li>📢 नये कार्मिक हेतु फॉर्म डाउनलोड करें।</li>
+                                        <li>📢 संगठनात्मक ढाँचे में संशोधन की सूचना।</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+    <!-- ===== Other content sections (hidden initially) ===== -->
+    <section id="mission" class="content-section d-none container my-5">
+        <h2>प्रस्तावना, गठन, उद्देश्य और सेवांए</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <img src="images/pejksorganogrm.jpg" class="d-block w-100 rounded">
+                </div>
+                <div class="col-md-5">
+                    <p>नवीन निविदाओं के लिए संपर्क करें.
+
+                        Contact for new tenders.
+
+                        नवीन निविदाओं को भरने के लिए सहायता एवं परामर्श उपलब्ध हैं.
+
+                        Help & Support available for filling ne tenders.
+
+                        संस्था नवीनीकरण एवं संस्था स्थापना हेतु संपर्क करें.
+
+                        Contact for renew trust and establishment of new trust.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="vision" class="content-section d-none container my-5">
+        <h2>निदेशक मंडल</h2>
+        <p>यहाँ निदेशक मंडल की जानकारी आएगी।</p>
+    </section>
+
+    <section id="sangathan" class="content-section d-none container my-5">
+        <h2>संगठनात्मक ढॉंचा</h2>
+        <img src="images/pejksorganogrm.jpg" alt="कार्य प्रणाली चित्र" class="img-thumbnail fixed-size">
+    </section>
+
+    <section id="karyapranali" class="content-section d-none container my-5">
+        <h2>कार्य प्रणाली</h2>
+
+        <img src="images/pejksorganogrm.jpg" alt="कार्य प्रणाली चित्र" class="img-thumbnail fixed-size">
+    </section>
+
+    <section id="samarthya" class="content-section d-none container my-5">
+        <h2>सामथ्‍य और उपलब्धियॉ</h2>
+        <p>यहाँ उपलब्धियों और सामर्थ्य का विवरण होगा।</p>
+    </section>
+
+    <section id="grahak" class="content-section d-none container my-5">
+        <h2>ग्राहक</h2>
+        <p>ग्राहकों की सूची और विवरण यहाँ रखा जा सकेगा।</p>
+    </section>
+
+    <section id="job1" class="content-section d-none container my-5">
+        <h2>नई नौकरियाँ</h2>
+        <p>यहाँ नई नौकरियों की लिस्ट आएगी।</p>
+    </section>
+
+    <section id="job2" class="content-section d-none container my-5">
+        <h2 class="text-center mb-4">रिक्तियाँ</h2>
+
+        <!-- 🔹 Job Listings -->
+        <!-- <ul class="list-group" id="jobList">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                अकाउंटेंट (Accountant)
+                <button class="btn btn-primary btn-sm apply-btn" data-job="Accountant">Apply</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                डाटा एंट्री ऑपरेटर (Data Entry Operator)
+                <button class="btn btn-primary btn-sm apply-btn" data-job="Data Entry Operator">Apply</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                सिक्योरिटी गार्ड (Security Guard)
+                <button class="btn btn-primary btn-sm apply-btn" data-job="Security Guard">Apply</button>
+            </li>
+        </ul> -->
+        <!-- 🔹 Job Listings (Scrollable) -->
+        <div style="max-height: 300px; overflow-y: auto; border: 1px solid #ddd; border-radius: 5px;">
+            <ul class="list-group list-group-flush" id="jobList">
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    फ्रंटएंड डेवलपर (Frontend Developer)
+                    <div>
+                        <button class="btn btn-info btn-sm job-desc-btn" data-job="Frontend Developer">Job
+                            Description</button>
+                        <button class="btn btn-primary btn-sm apply-btn" data-job="Frontend Developer">Apply</button>
+                    </div>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    बैकएंड डेवलपर (Backend Developer)
+                    <div>
+                        <button class="btn btn-info btn-sm job-desc-btn" data-job="Backend Developer">Job
+                            Description</button>
+                        <button class="btn btn-primary btn-sm apply-btn" data-job="Backend Developer">Apply</button>
+                    </div>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    डाटा एंट्री ऑपरेटर (Data Entry Operator)
+                    <div>
+                        <button class="btn btn-info btn-sm job-desc-btn" data-job="Data Entry Operator">Job
+                            Description</button>
+                        <button class="btn btn-primary btn-sm apply-btn" data-job="Data Entry Operator">Apply</button>
+                    </div>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    ऑफिस असिस्टेंट (Office Assistant)
+                    <div>
+                        <button class="btn btn-info btn-sm job-desc-btn" data-job="Office Assistant">Job
+                            Description</button>
+                        <button class="btn btn-primary btn-sm apply-btn" data-job="Office Assistant">Apply</button>
+                    </div>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    डाटा एनालिस्ट (Data Analyst)
+                    <div>
+                        <button class="btn btn-info btn-sm job-desc-btn" data-job="Data Analyst">Job
+                            Description</button>
+                        <button class="btn btn-primary btn-sm apply-btn" data-job="Data Analyst">Apply</button>
+                    </div>
+                </li>
+            </ul>
+
+        </div>
+        <div class="modal fade" id="jobDescModal" tabindex="-1" aria-labelledby="jobDescModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="jobDescModalLabel">Job Description</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body" id="jobDescContent">
+                        <!-- Job description will be loaded here dynamically -->
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 🔹 Hidden Form (shows after user clicks Apply) -->
+        <div id="jobFormContainer" class="mt-4 d-none">
+            <h4 id="selectedJob" class="text-success"></h4>
+            <form id="jobForm" name="submit-to-google-sheet">
+                <input type="hidden" name="jobTitle" id="jobTitle">
+
+                <input type="text" id="name" class="form-control my-2" name="name" placeholder="पूरा नाम" required>
+                <input type="email" id="email" class="form-control my-2" name="email" placeholder="ईमेल" required>
+                <input type="tel" id="phone" class="form-control my-2" name="phone" placeholder="फ़ोन नंबर" required>
+                <input type="text" id="pan" class="form-control my-2" name="pan" placeholder="PAN नंबर" required>
+                <input type="text" id="account" class="form-control my-2" name="account" placeholder="बैंक खाता संख्या"
+                    required>
+                <input type="text" id="ifsc" class="form-control my-2" name="ifsc" placeholder="IFSC कोड" required>
+
+                <button type="button" id="payBtn" class="btn btn-success w-100">
+                    ₹100 जमा करके नामांकन करें
+                </button>
+            </form>
+
+        </div>
+    </section>
+
+
+    <section id="job3" class="content-section d-none container my-5">
+        <h2>नौकरी पोस्ट करें</h2>
+        <p>यहाँ नौकरी पोस्ट करने का फॉर्म आएगा।</p>
+    </section>
+
+    <section id="dashboard" class="content-section d-none container my-5">
+        <h2>जॉब-डैशबोर्ड</h2>
+        <p>यहाँ जॉब-डैशबोर्ड की जानकारी आएगी।</p>
+    </section>
+
+    <section id="post-job" class="content-section d-none container my-5">
+        <h2>नौकरी पोस्ट करें (मुख्य)</h2>
+        <p>यहाँ नौकरी पोस्ट करने का फॉर्म आएगा।</p>
+    </section>
+
+    <!-- Contact (kept separate; add class if you want it toggled) -->
+    <section id="contact" class="container my-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <!-- image scroller -->
+        <div class="image-scroller mb-5">
+            <div class="image-track">
+                <img src="images/media/logos/logo1.jpg" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo2.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo3.jpg" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo4.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo5.jpg" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo6.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo7.jpg" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo8.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo9.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo10.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo11.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo12.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo13.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo14.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo15.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo16.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo17.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo18.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo19.png" alt="img1" class="img-thumbnail mx-2">
+                <img src="images/media/logos/logo20.png" alt="img1" class="img-thumbnail mx-2">
+
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <h4 class="text-success fw-bold">Contact Details : (Head Office)</h4>
+                <h5 class="text-success">PEJKS Management Services Pvt. Ltd.</h5>
+                <p>
+                    Bandiya, Haldwani Road, Kichha<br>
+                    Phone No. : 05944-315683<br>
+                    Email : support@pejksms.co.in
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h4 class="text-success fw-bold">Contact Details : (Branch Office)</h4>
+                <h5 class="text-success">PEJKS Management Services Pvt. Ltd.</h5>
+                <p>
+                    New Friends Colony, Ajabpur Kalan, Dehradun<br>
+                    Phone No. : +91-7500134436<br>
+                    Email : support@pejksms.co.in
+                </p>
+            </div>
+            <div class="col-md-4">
+                <h4 class="text-success fw-bold">Contact Form</h4>
+                <form id="contactForm">
+                    <div class="mb-3"><input type="text" name="name" class="form-control" placeholder="Your Name"
+                            required></div>
+                    <div class="mb-3"><input type="email" name="email" class="form-control" placeholder="Your Email"
+                            required></div>
+                    <div class="mb-3"><textarea name="message" class="form-control" rows="3" placeholder="Your Message"
+                            required></textarea></div>
+                    <button type="submit" class="btn btn-success w-100">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-white py-3 mt-5" style="background-color: #361D92;">
+        <div class="container text-center text-white">© 2025 PEJKS Management Services Pvt. Ltd. | All Rights Reserved
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- App JS (show/hide sections) -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Select only anchors with non-empty fragment hrefs
+            const links = document.querySelectorAll(".nav-link[href^='#']:not([href='#']), .dropdown-item[href^='#']:not([href='#'])");
+            const sections = document.querySelectorAll(".content-section");
+
+            // Ensure only home is visible initially
+            sections.forEach(s => s.classList.add("d-none"));
+            const home = document.getElementById("home");
+            if (home) home.classList.remove("d-none");
+
+            links.forEach(link => {
+                link.addEventListener("click", function (e) {
+                    const href = this.getAttribute("href");
+                    const targetId = href ? href.replace("#", "") : "";
+                    if (!targetId) return;
+
+                    e.preventDefault();
+
+                    // Hide all sections
+                    sections.forEach(section => section.classList.add("d-none"));
+
+                    // Show target section
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) targetSection.classList.remove("d-none");
+
+                    // Update active link appearance
+                    document.querySelectorAll(".nav-link, .dropdown-item").forEach(el => el.classList.remove("active"));
+                    // mark parent nav-link active (if dropdown-item clicked, also mark the parent nav-link)
+                    this.classList.add("active");
+                    const parentNavLink = this.closest(".dropdown-menu") ? document.querySelector(`[aria-labelledby="${this.closest('.dropdown-menu').getAttribute('aria-labelledby')}"]`) : null;
+                    if (parentNavLink) {
+                        parentNavLink.classList.add("active");
+                    }
+
+                    // Collapse mobile navbar if open
+                    const navbarCollapse = document.querySelector(".navbar-collapse");
+                    if (navbarCollapse && navbarCollapse.classList.contains("show")) {
+                        bootstrap.Collapse.getOrCreateInstance(navbarCollapse).hide();
+                    }
+                });
+            });
+        });
+
+
+        //RAJORPAY SCRIPT 
+
+
+
+        // document.getElementById("payBtn").addEventListener("click", function (e) {
+        //     e.preventDefault();
+
+        //     // Collect form data
+        //     const form = document.getElementById("jobForm");
+        //     const formData = new FormData(form);
+        //     const data = Object.fromEntries(formData.entries());
+
+        //     // ✅ Validate required fields
+        //     if (!data.name || !data.email || !data.phone || !data.pan || !data.account || !data.ifsc) {
+        //         alert("कृपया सभी फ़ील्ड भरें।");
+        //         return;
+        //     }
+
+        //     // Initialize Razorpay Checkout
+        //     var options = {
+        //         "key": "rzp_test_RFWAof4OjJz2HI", // ✅ Your Razorpay Key ID
+        //         "amount": 10000, // ₹100 in paise
+        //         "currency": "INR",
+        //         "name": "PEJKS Job Application",
+        //         "description": "Job Application Fee",
+        //         "handler": function (response) {
+        //             // ✅ After successful payment
+        //             alert("Payment Successful! Payment ID: " + response.razorpay_payment_id);
+
+        //             // Send form data + payment ID to Google Sheets
+        //             fetch("https://script.google.com/macros/s/AKfycbyV42JgnhISKfX_qz5q8F2qcO-7IVz3aYh3bibSUzw1Q_UdQtT_5aoQ4PMsSBFbP74rzA/exec", {
+        //                 method: "POST",
+        //                 body: JSON.stringify({
+        //                     name: data.name,
+        //                     email: data.email,
+        //                     phone: data.phone,
+        //                     pan: data.pan,
+        //                     account: data.account,
+        //                     ifsc: data.ifsc,
+        //                     payment_id: response.razorpay_payment_id
+        //                 }),
+        //                 headers: {
+        //                     "Content-Type": "application/json"
+        //                 }
+        //             })
+        //                 .then(res => res.json())
+        //                 .then(msg => {
+        //                     console.log("✅ Saved:", msg);
+        //                     alert("Form Submitted Successfully!");
+        //                 })
+        //                 .catch(err => {
+        //                     console.error("❌ Error saving data:", err);
+        //                     alert("❌ Error saving data: " + err);
+        //                 });
+        //         },
+        //         "prefill": {
+        //             "name": data.name,
+        //             "email": data.email,
+        //             "contact": data.phone
+        //         },
+        //         "theme": {
+        //             "color": "#3399cc"
+        //         }
+        //     };
+
+        //     var rzp1 = new Razorpay(options);
+        //     rzp1.open();
+        // });
+        // ✅ Your Google Script Web App URL
+        document.getElementById("payBtn").addEventListener("click", function (e) {
+            e.preventDefault();
+
+            const form = document.getElementById("jobForm");
+            const formData = new FormData(form);
+
+            // Get form values
+            const name = formData.get("name").trim();
+            const phone = formData.get("phone").trim();
+            const email = formData.get("email").trim();
+            const pan = formData.get("pan").trim().toUpperCase();
+            const account = formData.get("account").trim();
+            const ifsc = formData.get("ifsc").trim().toUpperCase();
+
+            // Validation patterns
+            const phonePattern = /^[6-9]\d{9}$/;
+            const panPattern = /^[A-Z]{5}[0-9]{4}[A-Z]{1}$/;
+            const ifscPattern = /^[A-Z]{4}0[A-Z0-9]{6}$/;
+
+            // Validation checks
+            if (name.length < 3) {
+                alert("कृपया सही पूरा नाम दर्ज करें (कम से कम 3 अक्षर)");
+                return;
+            }
+
+            if (!phonePattern.test(phone)) {
+                alert("कृपया 10 अंकों का वैध फ़ोन नंबर दर्ज करें");
+                return;
+            }
+
+            if (!email.includes("@") || !email.includes(".")) {
+                alert("कृपया वैध ईमेल पता दर्ज करें");
+                return;
+            }
+
+            if (!panPattern.test(pan)) {
+                alert("कृपया वैध PAN नंबर दर्ज करें (जैसे ABCDE1234F)");
+                return;
+            }
+
+            if (account.length < 9 || !/^\d+$/.test(account)) {
+                alert("कृपया वैध बैंक खाता संख्या दर्ज करें");
+                return;
+            }
+
+            if (!ifscPattern.test(ifsc)) {
+                alert("कृपया वैध IFSC कोड दर्ज करें (जैसे SBIN0001234)");
+                return;
+            }
+
+            // If all validations pass, proceed to Razorpay payment
+
+            var options = {
+                key: "rzp_test_RFWAof4OjJz2HI", // Your Razorpay Key ID
+                amount: 10000, // ₹100 in paise
+                currency: "INR",
+                name: "Job Application",
+                description: "Job Application Fee",
+                handler: function (response) {
+                    console.log("✅ Payment successful. Razorpay response:", response);
+
+                    // Add payment_id to formData
+                    formData.append("payment_id", response.razorpay_payment_id);
+
+                    console.log("📤 Sending data to Google Sheets...");
+
+                    // Send form data directly
+                    fetch(
+                        "https://script.google.com/macros/s/AKfycbwxgZ9OYXg_UqmxC7Se7fEDNecQm1R70m1Y0IxKKUWCse6nIGi1FAZQlT24TrTe_GS9hQ/exec",
+                        {
+                            method: "POST",
+                            body: formData
+                        }
+                    )
+                        .then((res) => res.json())
+                        .then((data) => {
+                            console.log("📥 Google Sheets response:", data);
+                            alert("✅ Application submitted successfully!");
+                        })
+                        .catch((err) => {
+                            console.error("❌ Error saving data:", err);
+                            alert("❌ Failed to save application. Please try again.");
+                        });
+                },
+                prefill: {
+                    name: name,
+                    email: email,
+                    contact: phone,
+                },
+                theme: {
+                    color: "#3399cc",
+                },
+            };
+
+            var rzp1 = new Razorpay(options);
+            rzp1.open();
+        });
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            const applyButtons = document.querySelectorAll(".apply-btn");
+            const formContainer = document.getElementById("jobFormContainer");
+            const selectedJob = document.getElementById("selectedJob");
+            const jobTitleInput = document.getElementById("jobTitle");
+
+            applyButtons.forEach(button => {
+                button.addEventListener("click", function () {
+                    const jobName = this.getAttribute("data-job");
+
+                    // Show form + update job title
+                    selectedJob.textContent = "आप " + jobName + " पद के लिए आवेदन कर रहे हैं";
+                    jobTitleInput.value = jobName;
+                    formContainer.classList.remove("d-none");
+
+                    // Scroll smoothly to the form
+                    formContainer.scrollIntoView({ behavior: "smooth" });
+                });
+            });
+        });
+
+
+        //Job Description 
+        const jobDescriptions = {
+            "Frontend Developer": `
+      <p>Design and develop responsive web applications ensuring great user experience. Salary: ₹40k–₹50k (negotiable).</p>
+      <strong>Key Skills:</strong>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>WordPress customization</li>
+        <li>Basic Python knowledge</li>
+        <li>Responsive design & cross-browser compatibility</li>
+      </ul>
+    `,
+            "Backend Developer": `
+      <p>Build and maintain server-side logic, APIs, and databases for scalable applications.</p>
+      <strong>Key Skills:</strong>
+      <ul>
+        <li>Node.js / Python / PHP</li>
+        <li>Database management (MySQL, MongoDB)</li>
+        <li>RESTful API development</li>
+        <li>Security & performance optimization</li>
+      </ul>
+    `,
+            "Office Assistant": `
+      <p>Support day-to-day office operations, manage files, and assist staff in administrative tasks.</p>
+      <strong>Key Skills:</strong>
+      <ul>
+        <li>Basic computer skills (MS Office/Google Workspace)</li>
+        <li>Good communication</li>
+        <li>Organizational & multitasking ability</li>
+      </ul>
+    `,
+            "Data Entry Operator": `
+      <p>Accurately input, update, and maintain company records in digital systems.</p>
+      <strong>Key Skills:</strong>
+      <ul>
+        <li>Fast & accurate typing</li>
+        <li>Attention to detail</li>
+        <li>Basic Excel/Spreadsheet knowledge</li>
+        <li>Confidentiality with data</li>
+      </ul>
+    `,
+            "Data Analyst": `
+      <p>Interpret and analyze data to generate actionable business insights.</p>
+      <strong>Key Skills:</strong>
+      <ul>
+        <li>Excel & Google Sheets</li>
+        <li>SQL / Python / R (preferred)</li>
+        <li>Data visualization (Power BI/Tableau)</li>
+        <li>Analytical & problem-solving skills</li>
+      </ul>
+    `
+        };
+
+        // Event delegation for job description buttons
+        document.getElementById('jobList').addEventListener('click', function (e) {
+            if (e.target && e.target.classList.contains('job-desc-btn')) {
+                const job = e.target.getAttribute('data-job');
+                const modalTitle = document.getElementById('jobDescModalLabel');
+                const modalBody = document.getElementById('jobDescContent');
+
+                modalTitle.textContent = job + " - Job Description";
+                modalBody.innerHTML = jobDescriptions[job] || "<p>Description not available.</p>";
+
+                // Show the modal
+                const jobModal = new bootstrap.Modal(document.getElementById('jobDescModal'));
+                jobModal.show();
+            }
+        });
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.getElementById("contactForm");
+
+            if (form) {
+                form.addEventListener("submit", function (e) {
+                    e.preventDefault();
+
+                    const formData = new FormData(form);
+                    formData.append("type", "contact"); // So backend knows it's contact form
+
+                    fetch("https://script.google.com/macros/s/AKfycbwxgZ9OYXg_UqmxC7Se7fEDNecQm1R70m1Y0IxKKUWCse6nIGi1FAZQlT24TrTe_GS9hQ/exec", {
+                        method: "POST",
+                        body: formData
+                    })
+                        .then(res => res.json())
+                        .then(data => {
+                            console.log("Server response:", data);
+                            alert("Message sent successfully!");
+                            form.reset();
+                        })
+                        .catch(err => {
+                            console.error("Error:", err);
+                            alert("Something went wrong. Please try again.");
+                        });
+                });
+            } else {
+                console.error("Contact form not found!");
+            }
+        });
+
+    </script>
+</body>
+
+</html>
